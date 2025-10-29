@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "module-2-project-milestone-2-Evelyne145/1.0.0": {
+        "runtime": {
+          "module-2-project-milestone-2-Evelyne145.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "module-2-project-milestone-2-Evelyne145/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
